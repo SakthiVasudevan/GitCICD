@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [Mathematical Operations]" guice-stage="DEVELOPMENT">
+  <parameter name="a" value="10"/>
+  <parameter name="b" value="5"/>
+  <parameter name="c" value="11"/>
+  <parameter name="d" value="4"/>
+  <test thread-count="5" name="Maths(failed)">
+    <classes>
+      <class name="TestngTest.MultiplyDivide">
+        <methods>
+          <include name="multiply"/>
+        </methods>
+      </class> <!-- TestngTest.MultiplyDivide -->
+    </classes>
+  </test> <!-- Maths(failed) -->
+</suite> <!-- Failed suite [Mathematical Operations] -->
